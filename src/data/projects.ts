@@ -161,7 +161,7 @@ export const projects: Project[] = [
     kind: 'demo',
     year: '2026',
     status: 'live',
-    liveUrl: 'https://mortgage-heb.viralisting.workers.dev/',
+    liveUrl: 'https://mortgage-advisor.zionwebcraft.com/',
     featured: false,
     cover: '/images/projects/mortgage-advisor.webp',
     challenge:
