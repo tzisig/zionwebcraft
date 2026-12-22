@@ -123,7 +123,7 @@ export const projects: Project[] = [
     kind: 'demo',
     year: '2026',
     status: 'live',
-    liveUrl: 'https://david-cohen-lawyer.pages.dev/',
+    liveUrl: 'https://ori-levi-lawyer.zionwebcraft.com/',
     featured: false,
     cover: '/images/projects/david-cohen-lawyer.webp',
     challenge:
