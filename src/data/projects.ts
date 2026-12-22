@@ -117,7 +117,7 @@ export const projects: Project[] = [
   },
   {
     slug: 'david-cohen-lawyer',
-    name: 'ד.כ דוד כהן, דיני עבודה',
+    name: 'א.ל אורי לוי, דיני עבודה',
     field: 'עריכת דין, תל אביב',
     category: 'business-website',
     kind: 'demo',
@@ -174,7 +174,7 @@ export const projects: Project[] = [
   },
   {
     slug: 'mimi-sasson-interiors',
-    name: 'Mimi Sasson Interiors',
+    name: 'Noa Bar Interiors',
     field: 'עיצוב פנים, ניו יורק, אנגלית',
     category: 'business-website',
     kind: 'demo',
