@@ -199,7 +199,7 @@ export const projects: Project[] = [
     kind: 'demo',
     year: '2026',
     status: 'live',
-    liveUrl: 'https://ai-tools-compare-d3b.pages.dev/',
+    liveUrl: 'https://ai-tools-compare.zionwebcraft.com/',
     featured: false,
     cover: '/images/projects/ai-tools-compare.webp',
     challenge:
