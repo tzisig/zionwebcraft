@@ -332,7 +332,7 @@ export const projects: Project[] = [
     kind: 'demo',
     year: '2026',
     status: 'live',
-    liveUrl: 'https://flowline-plumbing-il.pages.dev/',
+    liveUrl: 'https://flowline-plumbing.zionwebcraft.com/',
     featured: false,
     cover: '/images/projects/flowline-plumbing.webp',
     challenge:
