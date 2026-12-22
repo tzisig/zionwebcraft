@@ -294,7 +294,7 @@ export const projects: Project[] = [
     kind: 'demo',
     year: '2026',
     status: 'live',
-    liveUrl: 'https://arkada-realestate.pages.dev/',
+    liveUrl: 'https://arkada-realestate.zionwebcraft.com/',
     featured: false,
     cover: '/images/projects/arkada-realestate.webp',
     challenge:
