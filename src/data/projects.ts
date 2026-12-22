@@ -256,7 +256,7 @@ export const projects: Project[] = [
     kind: 'demo',
     year: '2026',
     status: 'live',
-    liveUrl: 'https://pirchei-hagefen-florist.pages.dev/',
+    liveUrl: 'https://pirchei-hagefen.zionwebcraft.com/',
     featured: false,
     cover: '/images/projects/pirchei-hagefen.webp',
     challenge:
