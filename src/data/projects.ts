@@ -313,7 +313,7 @@ export const projects: Project[] = [
     kind: 'demo',
     year: '2026',
     status: 'live',
-    liveUrl: 'https://adama-massage.pages.dev/',
+    liveUrl: 'https://adama-massage.zionwebcraft.com/',
     featured: false,
     cover: '/images/projects/adama-massage.webp',
     challenge:
