@@ -351,7 +351,7 @@ export const projects: Project[] = [
     kind: 'demo',
     year: '2026',
     status: 'live',
-    liveUrl: 'https://quiet-winter-roofing.pages.dev/',
+    liveUrl: 'https://quiet-winter-roofing.zionwebcraft.com/',
     featured: false,
     cover: '/images/projects/quiet-winter-roofing.webp',
     challenge:
