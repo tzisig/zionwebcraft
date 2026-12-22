@@ -275,7 +275,7 @@ export const projects: Project[] = [
     kind: 'demo',
     year: '2026',
     status: 'live',
-    liveUrl: 'https://vered-marketing.pages.dev/',
+    liveUrl: 'https://vered-marketing.zionwebcraft.com/',
     featured: false,
     cover: '/images/projects/vered-marketing.webp',
     challenge:
