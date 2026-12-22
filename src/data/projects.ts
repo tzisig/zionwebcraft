@@ -142,7 +142,7 @@ export const projects: Project[] = [
     kind: 'demo',
     year: '2026',
     status: 'live',
-    liveUrl: 'https://accountant-8or.pages.dev/',
+    liveUrl: 'https://cohen-accounting.zionwebcraft.com/',
     featured: false,
     cover: '/images/projects/cohen-accounting.webp',
     challenge:
