@@ -85,7 +85,7 @@ export const projects: Project[] = [
     kind: 'demo',
     year: '2026',
     status: 'live',
-    liveUrl: 'https://roni-segev-plumber.pages.dev/',
+    liveUrl: 'https://roni-segev.zionwebcraft.com/',
     featured: false,
     cover: '/images/projects/roni-segev-plumber.webp',
     challenge:
