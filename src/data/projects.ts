@@ -237,7 +237,7 @@ export const projects: Project[] = [
     kind: 'demo',
     year: '2026',
     status: 'live',
-    liveUrl: 'https://barnea-locksmith.pages.dev/',
+    liveUrl: 'https://barnea-locksmith.zionwebcraft.com/',
     featured: false,
     cover: '/images/projects/barnea-locksmith.webp',
     challenge:
