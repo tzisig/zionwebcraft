@@ -104,7 +104,7 @@ export const projects: Project[] = [
     kind: 'demo',
     year: '2026',
     status: 'live',
-    liveUrl: 'https://asaf-electric.pages.dev/',
+    liveUrl: 'https://asaf-electric.zionwebcraft.com/',
     featured: false,
     cover: '/images/projects/asaf-levin-electric.webp',
     challenge:
