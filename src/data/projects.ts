@@ -180,7 +180,7 @@ export const projects: Project[] = [
     kind: 'demo',
     year: '2026',
     status: 'live',
-    liveUrl: 'https://interior-designer-9cx.pages.dev/',
+    liveUrl: 'https://noa-bar-interiors.zionwebcraft.com/',
     featured: false,
     cover: '/images/projects/mimi-sasson-interiors.webp',
     challenge:
