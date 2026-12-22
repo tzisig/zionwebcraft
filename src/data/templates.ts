@@ -36,7 +36,7 @@ export const fieldLabels: Record<TemplateField | 'all', string> = {
   education: 'לימוד והדרכה',
 };
 
-const BASE = 'https://portfolio-heb.viralisting.workers.dev';
+const BASE = 'https://demos.zionwebcraft.com';
 
 export const templateUrl = (slug: string) => `${BASE}/${slug}/`;
 
