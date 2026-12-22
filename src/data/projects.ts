@@ -218,7 +218,7 @@ export const projects: Project[] = [
     kind: 'demo',
     year: '2026',
     status: 'live',
-    liveUrl: 'https://airtrace-hvac.pages.dev/',
+    liveUrl: 'https://airtrace-hvac.zionwebcraft.com/',
     featured: false,
     cover: '/images/projects/airtrace-hvac.webp',
     challenge:
