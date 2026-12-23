@@ -1,0 +1,16 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import PageHero from '../../components/PageHero.astro';
+import CtaBand from '../../components/CtaBand.astro';
+---
+<BaseLayout title="מאמרים ומדריכים על בניית אתרים" description="מדריכים קצרים וברורים על בניית אתרים לעסקים: מחירים, דף נחיתה או אתר, ומה לבדוק לפני שמשלמים.">
+  <PageHero eyebrow="מאמרים" title="מדריכים לפני שבונים אתר" lead="תשובות קצרות וברורות לשאלות שכל בעל עסק שואל, בלי שפה מקצועית מסובכת." />
+  <section class="section"><div class="container container--narrow">
+    <article class="card">
+      <h2><a href="/guides/how-much-does-a-website-cost/">כמה עולה אתר לעסק קטן? מחירים אמיתיים, בלי משחקים</a></h2>
+      <p>דף נחיתה, אתר תדמית, חנות ותחזוקה: כמה כל אחד עולה, למה המחיר הוא "החל מ", ומה לבדוק לפני שמשלמים למישהו.</p>
+    </article>
+  </div></section>
+  <CtaBand />
+</BaseLayout>
+<style>.card{border:1px solid var(--border,#ddd);border-radius:12px;padding:var(--space-4,1.5rem)}.card h2{margin-top:0}</style>
