@@ -106,5 +106,6 @@ export const nav: NavItem[] = [
   { label: 'מחירים', href: '/pricing' },
   { label: 'אודות', href: '/about' },
   { label: 'שאלות נפוצות', href: '/faq' },
+  { label: 'מאמרים', href: '/guides' },
   { label: 'צור קשר', href: '/contact' },
 ];
