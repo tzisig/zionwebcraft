@@ -18,7 +18,7 @@ export const site = {
    * Flip to true only when the Go Live gate is clear. Nothing else needs to
    * change: the meta tag and the X-Robots-Tag header both read this flag.
    */
-  indexing: false,
+  indexing: true,
 
   locale: 'he-IL',
   lang: 'he',
