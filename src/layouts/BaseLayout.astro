@@ -30,16 +30,43 @@ const { gaMeasurementId, metaPixelId } = site.analytics;
 const organization = {
   '@context': 'https://schema.org',
   '@type': 'ProfessionalService',
+  '@id': `${site.url}/#business`,
   name: site.nameHe,
   alternateName: site.name,
   description: site.tagline,
   url: site.url,
+  logo: `${site.url}/og-default.png`,
+  image: `${site.url}/og-default.png`,
+  priceRange: '₪500-₪5,500',
   telephone: `+${site.contact.whatsapp}`,
   email: site.contact.email,
   areaServed: 'IL',
   inLanguage: 'he-IL',
+  openingHoursSpecification: {
+    '@type': 'OpeningHoursSpecification',
+    dayOfWeek: ['Sunday', 'Monday', 'Tuesday', 'Wednesday', 'Thursday'],
+    opens: '09:00',
+    closes: '18:00',
+  },
+  founder: { '@type': 'Person', name: 'ציון סיגרון' },
+  sameAs: [
+    'https://www.instagram.com/zion.webcraft/',
+    'https://www.tiktok.com/@zion.web.craft',
+  ],
   address: { '@type': 'PostalAddress', addressCountry: 'IL' },
 };
+
+const website = {
+  '@context': 'https://schema.org',
+  '@type': 'WebSite',
+  '@id': `${site.url}/#website`,
+  name: site.nameHe,
+  alternateName: site.name,
+  url: site.url,
+  inLanguage: 'he-IL',
+  publisher: { '@id': `${site.url}/#business` },
+};
+const isHome = Astro.url.pathname === '/';
 ---
 
 <!doctype html>
@@ -92,6 +119,7 @@ const organization = {
     <meta name="twitter:card" content="summary_large_image" />
 
     <script is:inline type="application/ld+json" set:html={JSON.stringify(organization)} />
+    {isHome && <script is:inline type="application/ld+json" set:html={JSON.stringify(website)} />}
     {schema.map((s) => <script is:inline type="application/ld+json" set:html={JSON.stringify(s)} />)}
 
     {
