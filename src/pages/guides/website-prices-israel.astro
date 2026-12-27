@@ -1,0 +1,73 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import PageHero from '../../components/PageHero.astro';
+import CtaBand from '../../components/CtaBand.astro';
+import { waLink } from '../../config/site';
+const faq = [
+  { q: 'כמה עולה דף נחיתה בישראל?', a: 'אצל פרילנסר בדרך כלל 1,000-3,500 ₪, ובסטודיו או סוכנות 3,500-7,000 ₪, לרוב לפני מע"מ. ב-Zion Web Craft דף נחיתה מתחיל מ-500 ₪ להיקף בסיסי מוגדר.' },
+  { q: 'כמה עולה אתר תדמית לעסק קטן?', a: 'אצל פרילנסר בדרך כלל 2,500-7,000 ₪, ובסוכנות 6,000-15,000 ₪, לרוב לפני מע"מ. ב-Zion Web Craft אתר עסקי מתחיל מ-1,000 ₪ להיקף בסיסי מוגדר.' },
+  { q: 'המחירים בטבלה כוללים מע"מ?', a: 'רוב המחירים בשוק מתפרסמים לפני מע"מ, ולא תמיד זה כתוב במחירון. לכן כדאי לשאול כל ספק במפורש אם המחיר כולל מע"מ, דומיין ואחסון.' },
+  { q: 'למה הטווחים כל כך רחבים?', a: 'כי המחיר תלוי בהיקף, בתוכן, בעיצוב ובחיבורים. עמוד אחד עם טופס הוא לא אותו מוצר כמו אתר עם כתיבת תוכן, צילום, חנות וחיבור למערכת מלאי. הטבלה היא נקודת פתיחה להבנה, לא הצעת מחיר.' },
+];
+const schema = [
+  { '@context': 'https://schema.org', '@type': 'Article', headline: 'טבלת מחירי בניית אתרים בישראל 2026', description: 'כמה עולה לבנות אתר בישראל ב-2026: טבלת מחירים של דף נחיתה, אתר תדמית, חנות ותחזוקה אצל פרילנסר מול סטודיו, עם מקורות ומתודולוגיה.', inLanguage: 'he-IL', datePublished: '2026-12-27', dateModified: '2026-12-27', author: { '@type': 'Person', name: 'ציון סיגרון' }, publisher: { '@type': 'Organization', name: 'Zion Web Craft', logo: { '@type': 'ImageObject', url: 'https://zionwebcraft.com/og-default.png' } }, image: 'https://zionwebcraft.com/og-default.png', mainEntityOfPage: 'https://zionwebcraft.com/guides/website-prices-israel/' },
+  { '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: [ { '@type': 'ListItem', position: 1, name: 'בית', item: 'https://zionwebcraft.com/' }, { '@type': 'ListItem', position: 2, name: 'מאמרים', item: 'https://zionwebcraft.com/guides/' }, { '@type': 'ListItem', position: 3, name: 'טבלת מחירי בניית אתרים בישראל 2026', item: 'https://zionwebcraft.com/guides/website-prices-israel/' } ] },
+  { '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: faq.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })) },
+];
+---
+<BaseLayout title="טבלת מחירי בניית אתרים בישראל 2026" description="כמה עולה לבנות אתר בישראל ב-2026: טבלת מחירים של דף נחיתה, אתר תדמית, חנות ותחזוקה אצל פרילנסר מול סטודיו, עם מקורות ומתודולוגיה." schema={schema}>
+  <PageHero eyebrow="מאמרים" title="טבלת מחירי בניית אתרים בישראל 2026" lead="אספנו מחירונים ציבוריים מהחודשים האחרונים של 2026 וסידרנו אותם בטבלה אחת, כדי שתדעו מה מקובל בשוק לפני שמבקשים הצעת מחיר." />
+  <section class="section"><div class="container container--narrow prose">
+    <p>המחיר של אתר בישראל תלוי קודם כל במי בונה אותו ובהיקף העבודה. אותה כותרת, אתר תדמית, יכולה להיות חמישה עמודים פשוטים אצל פרילנסר או פרויקט מעוצב עם כתיבת תוכן וצילום בסוכנות. הטבלה הבאה מרכזת את הטווחים החוזרים במחירונים ציבוריים, עם הסבר מה כלול בדרך כלל בכל סוג אתר.</p>
+    <h2>טבלת המחירים</h2>
+    <table>
+      <thead><tr><th>סוג אתר</th><th>אצל פרילנסר</th><th>בסטודיו / סוכנות</th><th>מה כלול בדרך כלל</th></tr></thead>
+      <tbody>
+        <tr><td>דף נחיתה</td><td>1,000-3,500 ₪</td><td>3,500-7,000 ₪</td><td>עמוד אחד, טופס או כפתור וואטסאפ, התאמה למובייל. קופי, עיצוב אישי ומדידת המרות מעלים לראש הטווח ומעבר לו</td></tr>
+        <tr><td>אתר תדמית לעסק קטן</td><td>2,500-7,000 ₪</td><td>6,000-15,000 ₪</td><td>5-10 עמודים, שירותים, אודות, צור קשר, חיבור בסיסי לגוגל. כתיבת תוכן וצילום בדרך כלל בנפרד</td></tr>
+        <tr><td>חנות אונליין</td><td>5,000-12,000 ₪</td><td>10,000-30,000 ₪</td><td>עמודי מוצר, סליקה, משלוחים, ניהול מלאי והזמנות. הרבה מוצרים או חיבור למערכת מלאי מעלים מעבר לטווח</td></tr>
+        <tr><td>תחזוקה חודשית, אתר תדמית</td><td>100-500 ₪ לחודש</td><td>250-1,200 ₪ לחודש</td><td>עדכונים, גיבויים, ניטור ואבטחה בסיסית. שעות שינויים ודוחות מעלים לראש הטווח</td></tr>
+        <tr><td>תחזוקה חודשית, חנות</td><td>800-2,500 ₪ לחודש</td><td>1,200 ₪ לחודש ומעלה</td><td>כמו תדמית, ובנוסף בדיקת תהליך קנייה וסליקה וגיבוי תכוף יותר</td></tr>
+        <tr><td>דומיין co.il</td><td>50-100 ₪ לשנה</td><td>אותו דבר</td><td>נרשם על שם בעל העסק</td></tr>
+        <tr><td>אחסון</td><td>25-150 ₪ לחודש</td><td>לפי החבילה</td><td>לפעמים כלול בתחזוקה, לפעמים בנפרד. חשוב לשאול</td></tr>
+      </tbody>
+    </table>
+    <p>רוב המחירים בשוק מתפרסמים לפני מע"מ. הטווחים הם נקודת פתיחה להבנה, לא הצעת מחיר.</p>
+    <h2>המחירים ההתחלתיים של Zion Web Craft</h2>
+    <p>בנפרד מהשוק, אלה מחירי הכניסה שלנו להיקף בסיסי מוגדר, מתחת לטווח המקובל אצל רוב הפרילנסרים. ההיקף המדויק נקבע לפני תחילת העבודה, ו<a href="/calculator/">מחשבון מחיר האתר</a> נותן טווח לפי הבחירות שלכם. פירוט מלא יש בעמוד <a href="/pricing/">המחירים</a>.</p>
+    <table>
+      <thead><tr><th>שירות</th><th>מחיר התחלתי</th></tr></thead>
+      <tbody>
+        <tr><td>דף נחיתה</td><td>מ-500 ₪</td></tr>
+        <tr><td>אתר עסקי</td><td>מ-1,000 ₪</td></tr>
+        <tr><td>חנות אונליין</td><td>מ-5,500 ₪</td></tr>
+        <tr><td>תחזוקה</td><td>מ-250 ₪ לחודש</td></tr>
+      </tbody>
+    </table>
+    <h2>איך אספנו את המספרים</h2>
+    <p>הטווחים נאספו ב-27/12/2026 ממחירונים ומאמרי מחיר ציבוריים של בוני אתרים, סטודיואים ופורטלי השוואה בישראל, כולם מהחודשים האחרונים של 2026. לקחנו את הטווחים החוזרים אצל כמה מקורות והוצאנו חריגים קיצוניים לשני הכיוונים, למשל דפי נחיתה בעיצוב אישי מלא עם סליקה ו-CRM שמגיעים ל-15,000 ₪ ומעלה אצל פרילנסר, ואתרים מורכבים בפיתוח מותאם שמתחילים ב-15,000-20,000 ₪. רוב המחירים לפני מע"מ, ולא תמיד זה כתוב במחירון, לכן כדאי לשאול כל ספק. המחיר הסופי תלוי בהיקף, בתוכן, בעיצוב ובחיבורים, והטבלה לא מחליפה הצעת מחיר.</p>
+    <h2>מה לבדוק לפני שמשווים הצעות</h2>
+    <p>לפני שמשווים שני מספרים, בדקו שמדובר באותו היקף: כמה עמודים, מי כותב את התוכן, האם יש עיצוב אישי או תבנית, האם הדומיין והאחסון כלולים, מי הבעלים של האתר והדומיין, וכמה עולה שינוי קטן אחרי ההשקה. במדריך <a href="/guides/how-much-does-a-website-cost/">כמה עולה אתר לעסק קטן</a> פירטנו מה לבדוק לפני שמשלמים, וב<a href="/calculator/">מחשבון</a> אפשר לקבל טווח משוער בשש שאלות.</p>
+    <h2>שאלות נפוצות</h2>
+    {faq.map((f) => (<><h3>{f.q}</h3><p>{f.a}</p></>))}
+    <h2>מקורות שנבדקו</h2>
+    <ul>
+      <li><a href="https://kolbi.co.il/guides/website-cost" target="_blank" rel="noopener noreferrer">Kolbi, כמה עולה אתר לעסק קטן, מחירון 2026-2027</a></li>
+      <li><a href="https://anmotion.co.il/website-cost" target="_blank" rel="noopener noreferrer">AN Motion, עודכן 4/12/2026</a></li>
+      <li><a href="https://www.yr-development.co.il/blog/website-cost-2026" target="_blank" rel="noopener noreferrer">YR Development, נובמבר 2026</a></li>
+      <li><a href="https://digitaland.co.il/pricing/" target="_blank" rel="noopener noreferrer">Digitaland, מחירון דצמבר 2026</a></li>
+      <li><a href="https://bsite.co.il/web/business-website-cost-israel-2026/" target="_blank" rel="noopener noreferrer">BSite, 27/10/2026</a></li>
+      <li><a href="https://www.webgold.co.il/%d7%9b%d7%9e%d7%94-%d7%a2%d7%95%d7%9c%d7%94-%d7%91%d7%a0%d7%99%d7%99%d7%aa-%d7%90%d7%aa%d7%a8/" target="_blank" rel="noopener noreferrer">WebGold, מחירון 2026</a></li>
+      <li><a href="https://barakdigital.co.il/website-cost/" target="_blank" rel="noopener noreferrer">Barak Digital, עודכן 3/12/2026</a></li>
+      <li><a href="https://weblane.co.il/tools/website-cost-calculator" target="_blank" rel="noopener noreferrer">Weblane, עודכן 6/10/2026</a></li>
+      <li><a href="https://www.ec-webstudio.com/%d7%aa%d7%97%d7%96%d7%95%d7%a7%d7%aa-%d7%90%d7%aa%d7%a8-%d7%95%d7%95%d7%a8%d7%93%d7%a4%d7%a8%d7%a1/" target="_blank" rel="noopener noreferrer">EC Web Studio, עודכן 1/12/2026</a></li>
+      <li><a href="https://www.webgold.co.il/%d7%9b%d7%9e%d7%94-%d7%a2%d7%95%d7%9c%d7%94-%d7%aa%d7%97%d7%96%d7%95%d7%a7%d7%aa-%d7%90%d7%aa%d7%a8/" target="_blank" rel="noopener noreferrer">WebGold, כמה עולה תחזוקת אתר, דצמבר 2026</a></li>
+      <li><a href="https://compa.co.il/blog/wordpress-maintenance-cost/" target="_blank" rel="noopener noreferrer">Compa Digital, 7/10/2026</a></li>
+      <li><a href="http://first-site.co.il/blog/website-maintenance-cost/" target="_blank" rel="noopener noreferrer">First Site, דצמבר 2026</a></li>
+      <li><a href="https://wpwiz.co.il/wordpress-maintenance-cost/" target="_blank" rel="noopener noreferrer">WP-Wiz, נאסף 25/12/2026</a></li>
+    </ul>
+    <p><a class="btn btn--wa" href={waLink('היי, ראיתי את טבלת המחירים ורוצה הצעה לאתר')} target="_blank" rel="noopener noreferrer">שלחו הודעה בוואטסאפ</a></p>
+    <p>עוד במדריכים: <a href="/guides/how-much-does-a-website-cost/">כמה עולה אתר לעסק קטן</a>, <a href="/guides/website-maintenance-cost/">כמה עולה תחזוקת אתר</a>, ו<a href="/calculator/">מחשבון מחיר אתר</a>.</p>
+  </div></section>
+  <CtaBand />
+</BaseLayout>
