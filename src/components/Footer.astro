@@ -65,6 +65,7 @@ const year = new Date().getFullYear();
     <h2>נושאים</h2>
     <ul>
       {landings.map((l) => <li><a href={`/${l.slug}`}>{l.keyword}</a></li>)}
+      <li><a href="/website-design-tel-aviv">בניית אתרים בתל אביב</a></li>
       <li>
         <a href="/websites">{`בניית אתרים לפי מקצוע (${industries.length})`}</a>
       </li>
