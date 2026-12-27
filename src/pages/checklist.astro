@@ -1,0 +1,65 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import PageHero from '../components/PageHero.astro';
+import CtaBand from '../components/CtaBand.astro';
+import { waLink } from '../config/site';
+
+const faqs = [
+  { q: "למי הצ'קליסט מתאים?", a: 'לכל בעל עסק קטן שיש לו אתר או דף נחיתה ורוצה לדעת למה הוא לא מביא מספיק פניות, וגם למי שבונה אתר חדש ורוצה לבדוק אותו לפני ההשקה.' },
+  { q: 'כמה זמן לוקח לעבור עליו?', a: 'כעשר דקות מהטלפון. עוברים על 24 הבדיקות, מסמנים מה קיים ומה חסר, ומקבלים ציון שמראה איפה להתחיל לתקן.' },
+  { q: "הצ'קליסט באמת חינמי?", a: 'כן. מורידים את קובץ ה-PDF בלי להשאיר פרטים ובלי הרשמה. אם תרצו עזרה בתיקון מה שמצאתם, אפשר לפנות בוואטסאפ.' },
+];
+
+const schema = [
+  {
+    '@context': 'https://schema.org',
+    '@type': 'DigitalDocument',
+    name: "צ'קליסט אתר שמביא פניות",
+    description: "צ'קליסט חינמי להורדה: 24 בדיקות בחמישה חלקים לבדיקת אתר של עסק קטן, עם פירוש ציון וצעדי תיקון ראשונים.",
+    inLanguage: 'he-IL',
+    url: 'https://zionwebcraft.com/checklist/',
+    encodingFormat: 'application/pdf',
+    author: { '@type': 'Person', name: 'ציון סיגרון' },
+    publisher: { '@id': 'https://zionwebcraft.com/#business' },
+    isAccessibleForFree: true,
+  },
+  {
+    '@context': 'https://schema.org',
+    '@type': 'FAQPage',
+    mainEntity: faqs.map((f) => ({
+      '@type': 'Question',
+      name: f.q,
+      acceptedAnswer: { '@type': 'Answer', text: f.a },
+    })),
+  },
+  {
+    '@context': 'https://schema.org',
+    '@type': 'BreadcrumbList',
+    itemListElement: [
+      { '@type': 'ListItem', position: 1, name: 'בית', item: 'https://zionwebcraft.com/' },
+      { '@type': 'ListItem', position: 2, name: "צ'קליסט אתר שמביא פניות", item: 'https://zionwebcraft.com/checklist/' },
+    ],
+  },
+];
+---
+<BaseLayout title="צ'קליסט חינמי: אתר שמביא פניות, 24 בדיקות" description="הורידו צ'קליסט חינמי ב-PDF: 24 בדיקות בחמישה חלקים לבדיקת האתר שלכם מהטלפון, עם ציון וצעדי תיקון ראשונים. בלי להשאיר פרטים." schema={schema}>
+  <PageHero eyebrow="כלי חינמי" title="צ'קליסט אתר שמביא פניות" lead="24 בדיקות קצרות בחמישה חלקים: חמש השניות הראשונות, אמון, פנייה בלי מאמץ, תוכן שמוכר, וגוגל, מהירות ומדידה. עשר דקות מהטלפון, ויודעים בדיוק מה לתקן קודם." />
+  <section class="section"><div class="container container--narrow prose">
+    <p><a class="btn btn--wa" href="/checklist-website-leads.pdf" download>הורדת הצ'קליסט ב-PDF, חינם</a></p>
+    <h2>איך משתמשים בצ'קליסט</h2>
+    <p>פותחים את האתר שלכם בטלפון, כמו לקוח שמגיע מגוגל בפעם הראשונה. עוברים על כל בדיקה ומסמנים אם היא קיימת. בסוף סופרים את הסימונים: 20 עד 24 אומר שהאתר בנוי טוב וצריך בעיקר תנועה, 14 עד 19 אומר שיש כמה חסמים ששווה לתקן, ומתחת ל-14 כדאי לעצור ולתקן את הבסיס לפני שמשקיעים בפרסום.</p>
+    <h2>מה יש בפנים</h2>
+    <ul>
+      <li>חמש השניות הראשונות: האם ברור מיד מה אתם עושים, למי, ואיפה.</li>
+      <li>אמון: תמונות אמיתיות, המלצות, מחיר התחלתי ופרטים שקל לאמת.</li>
+      <li>פנייה בלי מאמץ: כפתורי חיוג ווואטסאפ, טופס קצר, ותשובה מהירה.</li>
+      <li>תוכן שמוכר: שירותים, אזורים, שאלות נפוצות ותשובות שעוזרות להחליט.</li>
+      <li>גוגל, מהירות ומדידה: הופעה בחיפוש, טעינה מהירה, ומעקב אחרי פניות.</li>
+    </ul>
+    <p>רוצים להבין קודם למה אתר לא מביא פניות? קראו את המדריך <a href="/guides/why-website-no-leads/">למה האתר לא מביא פניות, 7 סיבות</a>. רוצים לדעת כמה יעלה לתקן או לבנות מחדש? נסו את <a href="/calculator/">מחשבון מחיר האתר</a>, דף נחיתה החל מ-500 ₪ ואתר תדמית החל מ-1,000 ₪.</p>
+    <h2>שאלות נפוצות</h2>
+    {faqs.map((f) => (<><h3>{f.q}</h3><p>{f.a}</p></>))}
+    <p><a class="btn btn--wa" href={waLink("היי, עברתי על הצ'קליסט ורוצה עזרה בתיקון האתר")} target="_blank" rel="noopener noreferrer">שלחו הודעה בוואטסאפ</a></p>
+  </div></section>
+  <CtaBand />
+</BaseLayout>
