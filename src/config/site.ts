@@ -3,7 +3,7 @@
  * Fill in the TODO values before going live.
  */
 export const site = {
-  name: 'ZionWebCraft',
+  name: 'Zion Web Craft',
   nameHe: 'ציון וובקרפט',
   tagline: 'בונה לעסקים קטנים אתרים שמביאים לקוחות',
   url: 'https://zionwebcraft.com',
@@ -38,6 +38,7 @@ export const site = {
     phoneHref: 'tel:+972584433181',
     email: 'info@zionwebcraft.com',
     hours: 'א׳-ה׳, 09:00-18:00',
+    address: 'קיבוץ גלויות 166, אופקים',
   },
 
   // Formspree endpoint; submissions land in the inbox above.
